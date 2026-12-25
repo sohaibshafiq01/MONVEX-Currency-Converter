@@ -1,0 +1,581 @@
+
+/* =========================================
+   MONVEX - Currency Converter
+   Theme: Emerald & Charcoal
+========================================= */
+
+
+/* 1. GLOBAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* 2. CSS VARIABLES */
+
+:root {
+    --bg-color: #101714;
+    --card-color: #19231E;
+    --box-color: #202D26;
+
+    --primary-color: #35D69A;
+    --primary-dark: #1C9B6B;
+
+    --text-color: #F2F8F4;
+    --secondary-text: #9BAFA4;
+
+    --border-color: rgba(255, 255, 255, 0.08);
+}
+
+
+/* 3. BODY */
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+    min-height: 100vh;
+}
+
+
+/* 4. MAIN CONTAINER */
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 0 8%;
+}
+
+
+/* 5. NAVBAR */
+
+.navbar {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 28px 0;
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--primary-color);
+    color: #102019;
+
+    font-size: 22px;
+    font-weight: 800;
+
+    border-radius: 12px;
+}
+
+.logo h2 {
+    font-size: 22px;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+
+/* NAVBAR RIGHT */
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    color: var(--secondary-text);
+    font-size: 13px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+
+    background: var(--primary-color);
+    border-radius: 50%;
+
+    box-shadow: 0 0 10px var(--primary-color);
+}
+
+
+/* 6. MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 65px 0;
+}
+
+
+/* CONVERTER SECTION */
+
+.converter-section {
+    width: 100%;
+    max-width: 500px;
+}
+
+
+/* 7. HEADING */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    color: var(--primary-color);
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+
+    margin-bottom: 18px;
+}
+
+.section-heading h1 {
+    font-size: clamp(38px, 6vw, 54px);
+    line-height: 1.15;
+
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.section-heading h1 span {
+    color: var(--primary-color);
+}
+
+.description {
+    color: var(--secondary-text);
+
+    font-size: 14px;
+    line-height: 1.7;
+
+    margin-top: 16px;
+}
+
+
+/* 8. CONVERTER CARD */
+
+.converter-card {
+    background: linear-gradient(
+        145deg,
+        #1C2922,
+        #17211B
+    );
+
+    border: 1px solid var(--border-color);
+    border-radius: 22px;
+
+    padding: 28px;
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+
+/* CARD HEADER */
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.card-top h3 {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+
+/* LIVE BADGE */
+
+.live-badge {
+    background: rgba(53, 214, 154, 0.12);
+    color: var(--primary-color);
+
+    border: 1px solid rgba(53, 214, 154, 0.2);
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    padding: 7px 10px;
+    border-radius: 20px;
+}
+
+
+/* 9. CURRENCY BOX */
+
+.currency-box {
+    background: var(--box-color);
+
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+
+    padding: 18px;
+
+    transition: border 0.3s ease;
+}
+
+.currency-box:focus-within {
+    border-color: var(--primary-color);
+}
+
+
+/* LABEL */
+
+.currency-box label {
+    display: block;
+
+    color: var(--secondary-text);
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 13px;
+}
+
+
+/* 10. CURRENCY INPUT */
+
+.currency-input {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+/* AMOUNT INPUT */
+
+.currency-input input {
+    width: 60%;
+    min-width: 0;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: var(--text-color);
+
+    font-family: inherit;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.currency-input input::placeholder {
+    color: #65766B;
+}
+
+
+/* REMOVE NUMBER INPUT ARROWS */
+
+.currency-input input::-webkit-inner-spin-button,
+.currency-input input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.currency-input input[type="number"] {
+    appearance: textfield;
+}
+
+
+/* 11. CURRENCY SELECTOR */
+
+.currency-selector {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    background: #2C3B32;
+
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+
+    padding: 9px;
+
+    transition: border 0.3s ease;
+}
+
+
+/* COUNTRY FLAGS */
+
+.currency-selector img {
+    width: 25px;
+    height: 18px;
+
+    object-fit: cover;
+
+    border-radius: 3px;
+}
+
+
+/* CURRENCY DROPDOWN */
+
+.currency-selector select {
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: var(--text-color);
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+    padding: 3px;
+}
+
+.currency-selector select option {
+    background: #202D26;
+    color: white;
+}
+
+.currency-selector:focus-within {
+    border-color: var(--primary-color);
+}
+
+
+/* CURRENCY NAME */
+
+.currency-name {
+    color: var(--secondary-text);
+
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+
+/* 12. SWAP BUTTON */
+
+.swap-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    margin: 12px 0;
+}
+
+.swap-line {
+    flex: 1;
+    height: 1px;
+
+    background: var(--border-color);
+}
+
+.swap-container button {
+    width: 38px;
+    height: 38px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(53, 214, 154, 0.3);
+
+    background: rgba(53, 214, 154, 0.12);
+    color: var(--primary-color);
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.swap-container button:hover {
+    background: var(--primary-color);
+    color: #102019;
+
+    transform: rotate(180deg);
+}
+
+
+/* 13. RESULT BOX */
+
+.result-box {
+    border-color: rgba(53, 214, 154, 0.18);
+}
+
+#result {
+    color: var(--primary-color);
+
+    font-size: 28px;
+    font-weight: 700;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* 14. EXCHANGE INFORMATION */
+
+.exchange-info {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.exchange-info p {
+    color: var(--secondary-text);
+    font-size: 11px;
+}
+
+
+/* 15. CONVERT BUTTON */
+
+.convert-btn {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 16px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: var(--primary-color);
+    color: #102019;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.convert-btn span {
+    font-size: 20px;
+}
+
+.convert-btn:hover {
+    background: #50E5AC;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 25px rgba(53, 214, 154, 0.2);
+}
+
+.convert-btn:active {
+    transform: translateY(0);
+}
+
+.convert-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* 16. FOOTER */
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    padding: 22px 0;
+
+    border-top: 1px solid var(--border-color);
+
+    color: var(--secondary-text);
+    font-size: 11px;
+}
+
+
+/* 17. RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 0 5%;
+    }
+
+    .navbar {
+        padding: 20px 0;
+    }
+
+    .logo h2 {
+        font-size: 18px;
+    }
+
+    .nav-right {
+        font-size: 10px;
+    }
+
+    .main-content {
+        padding: 45px 0;
+    }
+
+    .converter-card {
+        padding: 20px;
+    }
+
+    .currency-input input,
+    #result {
+        font-size: 23px;
+    }
+
+    .currency-selector {
+        gap: 5px;
+        padding: 7px;
+    }
+
+    .currency-selector img {
+        width: 21px;
+        height: 15px;
+    }
+
+    .currency-selector select {
+        font-size: 11px;
+        padding: 3px;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+}

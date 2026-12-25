@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="MONVEX - A modern currency converter with exchange rates.">
+
+    <title>MONVEX | Currency Converter</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Navbar -->
+        <header class="navbar">
+
+            <div class="logo">
+                <span class="logo-icon">M</span>
+                <h2>MONVEX</h2>
+            </div>
+
+            <div class="nav-right">
+                <span class="status-dot"></span>
+                <span>Currency Exchange</span>
+            </div>
+
+        </header>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <section class="converter-section">
+
+                <!-- Section Heading -->
+                <div class="section-heading">
+
+                    <p class="eyebrow">
+                        SMART CURRENCY CONVERTER
+                    </p>
+
+                    <h1>
+                        Money moves.<br>
+                        <span>We convert.</span>
+                    </h1>
+
+                    <p class="description">
+                        Convert currencies with ease using
+                        the latest available exchange rates.
+                    </p>
+
+                </div>
+
+
+                <!-- Currency Converter Card -->
+                <div class="converter-card">
+
+                    <!-- Card Header -->
+                    <div class="card-top">
+
+                        <h3>Currency Converter</h3>
+
+                        <span class="live-badge" id="rateStatus">
+                            LIVE RATES
+                        </span>
+
+                    </div>
+
+
+                    <!-- FROM CURRENCY -->
+                    <div class="currency-box">
+
+                        <label for="amount">
+                            YOU SEND
+                        </label>
+
+                        <div class="currency-input">
+
+                            <!-- Amount Input -->
+                            <input
+                                type="number"
+                                id="amount"
+                                value="100"
+                                min="0"
+                                step="any"
+                                placeholder="Enter amount"
+                            >
+
+                            <!-- From Currency Selector -->
+                            <div class="currency-selector">
+
+                                <img
+                                    id="fromFlag"
+                                    src="https://flagcdn.com/w40/us.png"
+                                    alt="United States flag"
+                                >
+
+                                <select id="fromCurrency">
+
+                                    <option value="USD">USD</option>
+                                    <option value="PKR">PKR</option>
+                                    <option value="EUR">EUR</option>
+                                    <option value="GBP">GBP</option>
+                                    <option value="SAR">SAR</option>
+                                    <option value="AED">AED</option>
+                                    <option value="CAD">CAD</option>
+                                    <option value="AUD">AUD</option>
+                                    <option value="INR">INR</option>
+                                    <option value="CNY">CNY</option>
+                                    <option value="JPY">JPY</option>
+                                    <option value="TRY">TRY</option>
+                                    <option value="CHF">CHF</option>
+                                    <option value="SGD">SGD</option>
+                                    <option value="MYR">MYR</option>
+                                    <option value="BDT">BDT</option>
+                                    <option value="QAR">QAR</option>
+                                    <option value="KWD">KWD</option>
+                                    <option value="OMR">OMR</option>
+                                    <option value="BHD">BHD</option>
+                                    <option value="NZD">NZD</option>
+                                    <option value="ZAR">ZAR</option>
+                                    <option value="KRW">KRW</option>
+                                    <option value="THB">THB</option>
+                                    <option value="IDR">IDR</option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                        <!-- From Currency Name -->
+                        <p class="currency-name" id="fromName">
+                            US Dollar
+                        </p>
+
+                    </div>
+
+
+                    <!-- SWAP BUTTON -->
+                    <div class="swap-container">
+
+                        <div class="swap-line"></div>
+
+                        <button
+                            id="swapBtn"
+                            type="button"
+                            aria-label="Swap currencies"
+                            title="Swap currencies"
+                        >
+                            ⇅
+                        </button>
+
+                        <div class="swap-line"></div>
+
+                    </div>
+
+
+                    <!-- TO CURRENCY -->
+                    <div class="currency-box result-box">
+
+                        <label for="toCurrency">
+                            YOU RECEIVE
+                        </label>
+
+                        <div class="currency-input">
+
+                            <!-- Conversion Result -->
+                            <div id="result">
+                                0.00
+                            </div>
+
+                            <!-- To Currency Selector -->
+                            <div class="currency-selector">
+
+                                <img
+                                    id="toFlag"
+                                    src="https://flagcdn.com/w40/pk.png"
+                                    alt="Pakistan flag"
+                                >
+
+                                <select id="toCurrency">
+
+                                    <option value="PKR">PKR</option>
+                                    <option value="USD">USD</option>
+                                    <option value="EUR">EUR</option>
+                                    <option value="GBP">GBP</option>
+                                    <option value="SAR">SAR</option>
+                                    <option value="AED">AED</option>
+                                    <option value="CAD">CAD</option>
+                                    <option value="AUD">AUD</option>
+                                    <option value="INR">INR</option>
+                                    <option value="CNY">CNY</option>
+                                    <option value="JPY">JPY</option>
+                                    <option value="TRY">TRY</option>
+                                    <option value="CHF">CHF</option>
+                                    <option value="SGD">SGD</option>
+                                    <option value="MYR">MYR</option>
+                                    <option value="BDT">BDT</option>
+                                    <option value="QAR">QAR</option>
+                                    <option value="KWD">KWD</option>
+                                    <option value="OMR">OMR</option>
+                                    <option value="BHD">BHD</option>
+                                    <option value="NZD">NZD</option>
+                                    <option value="ZAR">ZAR</option>
+                                    <option value="KRW">KRW</option>
+                                    <option value="THB">THB</option>
+                                    <option value="IDR">IDR</option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                        <!-- To Currency Name -->
+                        <p class="currency-name" id="toName">
+                            Pakistani Rupee
+                        </p>
+
+                    </div>
+
+
+                    <!-- Exchange Rate Information -->
+                    <div class="exchange-info">
+
+                        <p id="exchangeRate">
+                            Exchange rate will appear here.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Convert Button -->
+                    <button
+                        id="convertBtn"
+                        class="convert-btn"
+                        type="button"
+                    >
+
+                        Convert Currency
+
+                        <span>→</span>
+
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- Footer -->
+        <footer class="footer">
+
+            <p>
+                © 2026 MONVEX. All rights reserved.
+            </p>
+
+            <p>
+                Built with HTML, CSS & JavaScript.
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <!-- JavaScript Files -->
+    <script src="currencies.js" defer></script>
+    <script src="script.js" defer></script>
+
+</body>
+
+</html>
